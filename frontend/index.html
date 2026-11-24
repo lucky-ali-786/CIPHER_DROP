@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/image_0293333b.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CipherDrop - Zero-Knowledge Cryptographic Vault</title>
+    <meta name="description" content="Zero-knowledge cryptographic secure file vault and document sharing platform with Shamir Secret Sharing." />
+    <meta property="og:title" content="CipherDrop - Zero-Knowledge Cryptographic Vault" />
+    <meta property="og:description" content="Zero-knowledge cryptographic secure file vault and document sharing platform with Shamir Secret Sharing." />
+    <meta property="og:image" content="/assets/aistudio/image_0293333b.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      (function() {
+        try {
+          var mode = localStorage.getItem('cipher_theme_mode');
+          var isDark = true;
+          if (mode === 'light') {
+            isDark = false;
+          } else if (mode === 'dark') {
+            isDark = true;
+          } else if (window.matchMedia) {
+            // Default to system preference
+            isDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          }
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.documentElement.classList.remove('light');
+            document.documentElement.setAttribute('data-theme', 'dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+            document.documentElement.setAttribute('data-theme', 'light');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="min-h-screen antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

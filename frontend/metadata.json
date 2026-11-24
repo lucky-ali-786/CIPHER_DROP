@@ -1,0 +1,5 @@
+{
+  "name": "CipherDrop - Zero-Knowledge Cryptographic Vault",
+  "description": "Zero-knowledge cryptographic secure file vault and document sharing platform with Shamir Secret Sharing.",
+  "capabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
