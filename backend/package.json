@@ -1,0 +1,36 @@
+{
+  "name": "cipherdrop-backend",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1152.0",
+    "@aws-sdk/lib-storage": "^3.1152.0",
+    "@bull-board/api": "^6.16.2",
+    "@bull-board/express": "^6.16.2",
+    "bcrypt": "^6.0.0",
+    "bullmq": "^5.66.2",
+    "clamscan": "^2.4.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.3.0",
+    "ioredis": "^5.8.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.11.2",
+    "nodemailer": "^10.1.2",
+    "rate-limit-redis": "^4.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "supertest": "^7.3.0",
+    "vitest": "^4.1.11"
+  }
+}
