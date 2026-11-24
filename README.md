@@ -25,7 +25,7 @@ CipherDrop is an end-to-end encrypted document storage platform engineered aroun
 ---
 
 ## System Architecture
-![CipherDrop Architecture](./docs/architecture.png)
+![CipherDrop Architecture](./architecture.png)
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │                         CLIENT BROWSER (WebCrypto API)                       │
